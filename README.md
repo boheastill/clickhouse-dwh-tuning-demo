@@ -129,4 +129,4 @@ happy to walk through). The point is the method and the measurement, shown end t
 
 ---
 
-**Author**: [Bohea](https://boheastill.com) — independent industrial software engineer (Shenzhen). Operator HMIs · device integration · machine data into your customer's ERP. More runnable demos & engineering notes on the site.
+**Have a slow ClickHouse / OLAP table or high-volume telemetry pipeline?** I run measured schema & query-tuning engagements proved against `system.query_log` before touching production. **[3-day Feasibility Sprint ($750)](https://boheastill.com/sprint/?r=gh-clickhouse)** · **[hi@boheastill.com](mailto:hi@boheastill.com)** · **[boheastill.com](https://boheastill.com/?r=gh-clickhouse)**
